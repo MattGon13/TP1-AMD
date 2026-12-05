@@ -2,3 +2,4 @@ __venv
 .ipynb_checkpoints
 __container\postgres\data_pgadmin
 __container\postgres\data_postgres
+TeP_01_inpatient_ambulatory_care/03_output
