@@ -3,3 +3,4 @@ __venv
 __container\postgres\data_pgadmin
 __container\postgres\data_postgres
 TeP_01_inpatient_ambulatory_care/03_output
+TeP_01_inpatient_ambulatory_care/02_code/exemplo_antigo.ipynb
