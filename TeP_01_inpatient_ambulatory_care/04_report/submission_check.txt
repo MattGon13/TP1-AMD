@@ -1,0 +1,47 @@
+PTS | MLDM | Submission verification | rev01
+====================================================================
+activity: TeP_01_inpatient_ambulatory_care
+group: G01
+requirements: 01_input/_mLDm_xx_submission_requirements_rev01.txt
+archive: submitted_G01_TeP_01_inpatient_ambulatory_care.zip
+
+[TO_ADAPT]
+  [OK] 02_code/_mLDm_00_sns_selected_solutions.ipynb | Adapted copy: 02_code/00_sns_selected_solutions.ipynb
+
+[TO_EXIST]
+  [OK] 03_output/sns_analytical_dataset.csv | File
+
+[TO_ZIP]
+  [OK] 02_code/ | 7 eligible file(s)
+  [OK] 02_code/01_sns_build_modelling_datasets.ipynb | 1 eligible file(s)
+  [OK] 02_code/02_deployed_predictors.py | 1 eligible file(s)
+  [OK] 03_output/sns_deployed_models.joblib | 1 eligible file(s)
+  [OK] 03_output/sns_integration_check.csv | 1 eligible file(s)
+  [OK] 03_output/_mLDm_00_sns_data_C_prediction.csv | 1 eligible file(s)
+  [OK] 04_report/report.pdf | 1 eligible file(s)
+  [OK] 04_report/README.txt | 1 eligible file(s)
+
+Selected ZIP entries:
+  02_code/00_sns_selected_solutions.ipynb
+  02_code/01_sns_build_modelling_datasets.ipynb
+  02_code/02_deployed_predictors.py
+  02_code/exemplo_antigo.ipynb
+  02_code/models_train_test.ipynb
+  02_code/oneRClassifier.py
+  02_code/period_transformer.py
+  03_output/_mLDm_00_sns_data_C_prediction.csv
+  03_output/sns_deployed_models.joblib
+  03_output/sns_integration_check.csv
+  04_report/README.txt
+  04_report/report.pdf
+  04_report/submission_check.txt
+
+zip-entries: 13
+required: 10
+found: 10
+missing: 0
+configuration-errors: 0
+STATUS: OK
+
+Note: This tool checks file presence/structure only, not the semantic
+correctness of notebooks, models, datasets, or predictions.

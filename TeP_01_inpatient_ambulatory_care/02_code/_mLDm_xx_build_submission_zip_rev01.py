@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+
+from __future__ import annotations
 BANNER = \
 """
 # ----------------------------------------------------------------------
@@ -36,7 +38,6 @@ run from mLDm_MoP_workspace (installed copy):
 
 # ----------------------------------------------------------------------
 # ----------------------------------------------------------------------
-from __future__ import annotations
 
 from dataclasses import dataclass
 from fnmatch import fnmatchcase
@@ -115,7 +116,7 @@ def normalize_group(value: str) -> str:
 
 def activity_name_is_valid(name: str) -> bool:
     return ((name.startswith("MoP_") and len(name) > len("MoP_")) or
-            (name.startswith("_TeP_") and len(name) > len("_TeP_")))
+            (name.startswith("TeP_") and len(name) > len("TeP_")))
 
 
 def is_plain_directory(path: Path, purpose: str) -> bool:

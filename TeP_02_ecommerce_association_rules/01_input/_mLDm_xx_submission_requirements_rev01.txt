@@ -1,0 +1,42 @@
+# ----------------------------------------------------------------------
+# PTS | Paulo Trigo Silva
+# mLDm | TeP_02 | ecommerce_association_rules
+# submission requirements | rev01
+# ----------------------------------------------------------------------
+
+[TO_ADAPT]
+# no mandatory adaptations of the provided code
+
+[TO_EXIST]
+# provided materials
+01_input/_mLDm_00_ecommerce_data.csv
+01_input/_mLDm_00_ecommerce_sample.csv
+01_input/_mLDm_xx_submission_requirements_rev01.txt
+02_code/_mLDm_01_clean_dataset.py
+02_code/_mLDm_02_ecommerce_guided_exploration.ipynb
+02_code/_mLDm_xx_build_submission_zip_rev01.py
+
+# guided exploration datasets (local only)
+03_output/_mLDm_00_ecommerce_sample_clean.csv
+03_output/_mLDm_00_ecommerce_sample_basket.csv
+
+# other experimental datasets and results must be available locally
+# their filenames are freely chosen and documented in README.txt
+
+[TO_ZIP]
+# mandatory standalone application
+02_code/00_generate_results.py
+
+# student code (provided _mLDm_ files are excluded automatically)
+02_code/
+
+# summary results (no event records or transaction identifiers)
+# support-confidence: admissible threshold pairs and their rule counts only
+03_output/support_confidence.csv
+03_output/selected_rules.csv
+03_output/support_confidence.png
+
+# documentation
+04_report/report.pdf
+04_report/README.txt
+# submission_check.txt is generated and included automatically
