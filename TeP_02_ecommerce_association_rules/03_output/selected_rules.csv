@@ -1,0 +1,13 @@
+quadrant,min_support,min_confidence,antecedents,consequents,support,confidence,lift
+q2_low_support_high_confidence,0.02,0.75,"lon_2125, lon_4004",lon_4508,0.020283,0.759358,8.28079
+q3_low_support_low_confidence,0.02,0.5,"lon_2125, lon_4504",lon_4508,0.021426,0.681818,7.435217
+q3_low_support_low_confidence,0.02,0.5,"lon_4504, lon_4508",lon_2125,0.021426,0.663717,8.081185
+q3_low_support_low_confidence,0.02,0.5,"lon_2125, lon_4508",lon_4504,0.021426,0.641026,8.204425
+q3_low_support_low_confidence,0.02,0.5,"lon_4004, lon_4504",lon_4508,0.020426,0.740933,8.079859
+q3_low_support_low_confidence,0.02,0.5,"lon_4004, lon_4508",lon_4504,0.020426,0.684211,8.757144
+q3_low_support_low_confidence,0.02,0.5,"lon_4504, lon_4508",lon_4004,0.020426,0.632743,10.022254
+q3_low_support_low_confidence,0.02,0.5,"lon_2125, lon_4004",lon_4508,0.020283,0.759358,8.28079
+q3_low_support_low_confidence,0.02,0.5,"lon_4004, lon_4508",lon_2125,0.020283,0.679426,8.272453
+q3_low_support_low_confidence,0.02,0.5,"lon_2125, lon_4508",lon_4004,0.020283,0.606838,9.611923
+q4_high_support_low_confidence,0.032,0.4,lon_2125,lon_4508,0.033424,0.406957,4.437855
+q4_high_support_low_confidence,0.032,0.4,lon_4504,lon_4508,0.032281,0.413163,4.505533
